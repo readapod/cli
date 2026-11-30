@@ -1,0 +1,49 @@
+{
+  "name": "readapod",
+  "version": "0.1.0",
+  "description": "Official Readapod CLI: search podcast & YouTube transcripts, sync close readings, highlights and Markdown notes into Obsidian, generate APA/MLA/Chicago citations, and install the Readapod Agent Skill.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://readapod.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/readapod/cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/readapod/cli/issues"
+  },
+  "keywords": [
+    "readapod",
+    "podcast",
+    "podcast-transcript",
+    "youtube-transcript",
+    "obsidian",
+    "markdown",
+    "notes",
+    "cli",
+    "mcp",
+    "agent-skill",
+    "citation",
+    "pkm"
+  ],
+  "bin": {
+    "readapod": "./bin/readapod.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "skill",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "typecheck": "node --check src/cli.mjs && node --check src/client.mjs && node --check src/obsidian.mjs && node --check src/bridge.mjs && node --check src/skill-install.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
