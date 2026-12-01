@@ -27,7 +27,7 @@
     "pkm"
   ],
   "bin": {
-    "readapod": "./bin/readapod.mjs"
+    "readapod": "bin/readapod.mjs"
   },
   "files": [
     "bin",
