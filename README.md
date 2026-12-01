@@ -8,7 +8,7 @@ Official command-line tool for [Readapod](https://readapod.com): search podcast 
 - **Free account included** — public `cite` and `resolve` commands even work with no account
 - Also bundles the Readapod [Agent Skill](https://github.com/readapod/skill) (`readapod skill install`) and stdio [MCP bridge](https://github.com/readapod/mcp) (`readapod mcp`)
 
-> Documentation: [readapod.com/mcp](https://readapod.com/mcp) · Create a token: [readapod.com/account#api](https://readapod.com/account#api)
+> Documentation: [readapod.com/docs/cli](https://readapod.com/docs/cli) · Create a token: [readapod.com/account#api](https://readapod.com/account#api)
 
 ## Try It Now (No Account Needed)
 
